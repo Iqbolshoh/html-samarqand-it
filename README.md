@@ -10,7 +10,7 @@
 
 ## ✨ Live Demo
 
-🔗 [View Live Demo](https://your-github-username.github.io/samarqand-it-landing/) *(GitHub Pages linkini qo'shing)*
+🔗 [Source code](https://github.com/Iqbolshoh/html-samarqand-it)
 
 ## 🎯 About The Project
 
