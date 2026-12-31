@@ -76,7 +76,7 @@ samarqand-it/
 
 1. Clone the repository
 ```bash
-git clone https://github.com/Iqbolshoh/samarqand-it-landing.git
+git clone https://github.com/Iqbolshoh/html-samarqand-it.git
 ```
 
 ## 👨‍💻 Author
