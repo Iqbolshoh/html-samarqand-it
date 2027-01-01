@@ -1,176 +1,153 @@
-# 🌄 Samarqand & IT | Inspirational Landing Page
+# 🌄 Samarqand & IT — Developer Landing Page
 
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+A one-page, dark-themed landing page for a full-stack developer from Samarkand, Uzbekistan. 🇺🇿 Its motto: **"Code that connects cultures & creativity."** It has a hero with quick stats, a services section, animated counters and a contact call to action.
 
-> **From Samarkand to the World — Code that connects cultures & creativity**
+Everything lives in a single `index.html` file (HTML, CSS and vanilla JavaScript). No build step, no dependencies, no frameworks. ⚡
 
-![Landing Page Preview](https://via.placeholder.com/1200x630/0a0f2c/60a5fa?text=Samarqand+%26+IT)
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-%23F7DF1C.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Dependencies-none-success.svg?style=for-the-badge" alt="No dependencies">
+  <img src="https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge" alt="MIT License">
+</p>
 
-## ✨ Live Demo
+## 📚 Table of Contents
 
-🔗 [Source code](https://github.com/Iqbolshoh/html-samarqand-it)
+- [✨ Features](#-features)
+- [📸 Screenshots](#-screenshots)
+- [🧭 Page Sections](#-page-sections)
+- [🚀 Getting Started](#-getting-started)
+- [🎨 Customizing](#-customizing)
+- [🗂 Structure](#-structure)
+- [🛠 Tech Stack](#-tech-stack)
+- [🤝 Contributing](#-contributing)
+- [📄 License](#-license)
+- [📬 Connect with Me](#-connect-with-me)
 
-## 🎯 About The Project
+## ✨ Features
 
-This is a **modern, responsive landing page** inspired by the spirit of **Samarkand** — blending ancient Silk Road heritage with cutting-edge IT creativity. Perfect for:
+- 🌌 **Dark gradient theme** with blue-to-purple gradient text, glassy cards and a custom scrollbar.
+- 🦸 **Hero section** with a badge, headline, call-to-action button, three quick stats and an inline SVG illustration.
+- 🔁 **Badge that changes** from "From Samarkand to the world" to "Code. Culture. Creativity." three seconds after the page loads.
+- 🧩 **Three service cards** (Frontend, Backend, UI/UX) that lift and glow on hover.
+- 🔢 **Animated counters** (years of code, languages spoken, projects shipped, coffees per month) that count up once, when the section scrolls into view.
+- 🧭 **Smooth scrolling** from the navigation links and buttons to each section.
+- 📱 **Responsive layout:** below 780 px the navbar and hero stack and the cards go to one column.
+- 🪶 **One file, zero dependencies:** open `index.html` and it works.
 
-- Full-Stack Developer portfolios
-- Tech agencies from Central Asia
-- Personal branding (like Iqbolshoh Ilhomjonov)
+## 📸 Screenshots
 
-## 🚀 Features
+### 🖥 Desktop
 
-| Feature | Description |
-|---------|-------------|
-| 🎨 **Glassmorphism Design** | Modern backdrop-filter effects |
-| 📱 **Fully Responsive** | Works perfectly on mobile, tablet & desktop |
-| 🔢 **Animated Counters** | Numbers increase smoothly on scroll |
-| 🌈 **Gradient Text & Icons** | Eye-catching color schemes |
-| 🧭 **Smooth Navigation** | Scroll to sections without jumps |
-| ⚡ **Interactive Elements** | Hover effects, dynamic badge change |
-| 🎯 **Call-to-Action Buttons** | Ready for contact or download |
+| Full page |
+| :---: |
+| ![Full page on desktop](./screenshots/desktop-full.webp) |
 
-## 🛠️ Built With
+| Hero on load | Hero after the badge change |
+| :---: | :---: |
+| ![Hero](./screenshots/desktop-hero.webp) | ![Hero with the changed badge](./screenshots/desktop-hero-badge.webp) |
 
-- **HTML5** — Semantic structure
-- **CSS3** — Flexbox, Grid, Custom properties, Animations
-- **Vanilla JavaScript** — Intersection Observer, Dynamic counters, Smooth scroll
+| Services | Service card on hover |
+| :---: | :---: |
+| ![Services](./screenshots/desktop-services.webp) | ![Service card hover](./screenshots/desktop-services-hover.webp) |
 
-## 📂 Project Structure
-```bash
+| Animated counters (finished) | Contact call to action |
+| :---: | :---: |
+| ![Counters](./screenshots/desktop-stats.webp) | ![Contact](./screenshots/desktop-contact.webp) |
 
-samarqand-it/
-├── index.html # Main landing page
-├── README.md # Project documentation
-└── (optional assets)
-├── css/
-│ └── style.css # Separated CSS (if needed)
-└── js/
-└── script.js # Separated JS (if needed)
+### 📱 Mobile (390 px)
 
-```
+| Hero | Hero after the badge change | Services |
+| :---: | :---: | :---: |
+| ![Mobile hero](./screenshots/mobile-hero.webp) | ![Mobile hero badge](./screenshots/mobile-hero-badge.webp) | ![Mobile services](./screenshots/mobile-services.webp) |
 
+| Counters | Contact | Full page (top) | Full page (bottom) |
+| :---: | :---: | :---: | :---: |
+| ![Mobile counters](./screenshots/mobile-stats.webp) | ![Mobile contact](./screenshots/mobile-contact.webp) | ![Mobile full page, top](./screenshots/mobile-full-1.webp) | ![Mobile full page, bottom](./screenshots/mobile-full-2.webp) |
 
-## 🎨 Color Palette
+## 🧭 Page Sections
 
-| Color | Hex | Usage |
-|-------|-----|-------|
-| Dark Blue | `#0a0f2c` | Background |
-| Blue | `#3b82f6` | Primary accent |
-| Purple | `#c084fc` | Secondary gradient |
-| Light Text | `#f0f3fa` | Main text |
-| Muted | `#cbd5e1` | Subtext |
-
-## 📊 Stats Displayed
-
-- ✅ 3+ Years of experience
-- ✅ 5 Languages spoken (Tajik, Persian, Uzbek, Russian, English)
-- ✅ 28 Projects shipped
-- ✅ 184 Coffees/month (developer fuel ☕)
+| Section | Anchor | What it shows |
+| --- | --- | --- |
+| 🏠 Navbar | — | "SAMIT" logo, links to every section and a "Let's Talk" button |
+| 🦸 Hero | — | Headline, pitch, "Start a project" button, 3 stats, SVG star |
+| 🧩 Services | `#services` | "What I Deliver": Frontend Magic, Backend Power, UI/UX Soul |
+| 🔢 Facts | `#stats` | Four counters that animate on scroll |
+| 📩 Connect | `#contact` | "Let's create something legendary" call to action with contact buttons |
+| 🦶 Footer | — | Copyright line |
 
 ## 🚀 Getting Started
 
-### Local Development
-
-1. Clone the repository
 ```bash
 git clone https://github.com/Iqbolshoh/html-samarqand-it.git
+cd html-samarqand-it
 ```
 
-## 👨‍💻 Author
+Then either:
 
-**Iqbolshoh Ilhomjonov**
+- 📂 open `index.html` straight in your browser, or
+- 🌐 serve the folder locally, for example:
 
-🚀 Full-Stack Developer
+```bash
+python3 -m http.server 8000
+# open http://localhost:8000
+```
 
-🌍 Uzbekistan, Samarqand
+## 🎨 Customizing
 
-🌐 https://iqbolshoh.uz/
+Everything is in `index.html`:
 
-💼 Freelancer & Web Developer
+- ✏️ **Texts:** edit the hero, service cards and call to action directly in the HTML.
+- 🔢 **Counter targets:** change `targetExp`, `targetLang`, `targetProj` and `targetCoffee` in `animateNumbers()`.
+- 🎨 **Colors:** the main palette is `#0a0f2c` (background), `#3b82f6` (blue), `#c084fc` (purple) and `#facc15` (counter yellow), set in the `<style>` block.
+- ⏱ **Badge delay:** the `setTimeout(..., 3000)` at the end of the script.
 
-📈 4+ Years of Experience Building Modern Websites
+## 🗂 Structure
 
----
+```text
+html-samarqand-it/
+├── index.html     # the whole page: markup, styles and script
+├── screenshots/   # README screenshots (WebP)
+├── LICENSE
+└── README.md
+```
 
-## ⭐ Support
+## 🛠 Tech Stack
 
-If you like this project, don't forget to leave a star ⭐ on GitHub. Your support helps motivate the development of more open-source projects.
-
-Thank you for visiting this repository!
-
-
-## 📜 License
-
-This project is open-source and available under the **MIT License**.
+- 🧱 **HTML5** — single-page markup with an inline SVG
+- 🎨 **CSS3** — Flexbox, gradients, `backdrop-filter`, transitions and a media query
+- ⚙️ **Vanilla JavaScript** — scroll-triggered counters, smooth scrolling and a timed badge swap
 
 ## 🤝 Contributing
 
-🎯 Contributions are welcome! If you have suggestions or want to enhance the project, feel free to fork the repository and submit a pull request.
+Contributions are welcome! 🎉
+
+1. 🍴 Fork the repository
+2. 🌿 Create a branch: `git checkout -b feature/my-idea`
+3. 💾 Commit your changes: `git commit -m "feat: add my idea"`
+4. 🚀 Push and open a pull request
+
+Ideas: a mobile hamburger menu, a light theme toggle, or a real contact form.
+
+## 📄 License
+
+This project is licensed under the [MIT License](./LICENSE).
 
 ## 📬 Connect with Me
 
-💬 I love meeting new people and discussing tech, business, and creative ideas. Let’s connect! You can reach me on these platforms:
+💬 I love meeting new people and discussing tech, business, and creative ideas. Let's connect! You can reach me on these platforms:
 
 <div align="center">
-  <table>
-    <tr>
-      <td>
-        <a href="https://iqbolshoh.uz" target="_blank">
-          <img src="https://img.icons8.com/color/48/domain.png" 
-               height="40" width="40" alt="Website" title="Website" />
-        </a>
-      </td>
-      <td>
-        <a href="mailto:iilhomjonov777@gmail.com" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/gmail.svg"
-               height="40" width="40" alt="Email" title="Email" />
-        </a>
-      </td>
-      <td>
-        <a href="https://github.com/iqbolshoh" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg"
-               height="40" width="40" alt="GitHub" title="GitHub" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.linkedin.com/in/iqbolshoh/" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/linkedin.svg"
-               height="40" width="40" alt="LinkedIn" title="LinkedIn" />
-        </a>
-      </td>
-      <td>
-        <a href="https://t.me/iqbolshoh_777" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/telegram.svg"
-               height="40" width="40" alt="Telegram" title="Telegram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://wa.me/998997799333" target="_blank">
-          <img src="https://github.com/gayanvoice/github-active-users-monitor/blob/master/public/images/icons/whatsapp.svg"
-               height="40" width="40" alt="WhatsApp" title="WhatsApp" />
-        </a>
-      </td>
-      <td>
-        <a href="https://instagram.com/iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg"
-               height="40" width="40" alt="Instagram" title="Instagram" />
-        </a>
-      </td>
-      <td>
-        <a href="https://x.com/iqbolshoh_777" target="_blank">
-          <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"
-               height="40" width="40" alt="X" title="X (Twitter)" />
-        </a>
-      </td>
-      <td>
-        <a href="https://www.youtube.com/@Iqbolshoh_777" target="_blank">
-          <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
-               height="40" width="40" alt="YouTube" title="YouTube" />
-        </a>
-      </td>
-    </tr>
-  </table>
+
+[![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://iqbolshoh.uz)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iilhomjonov777@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iqbolshoh)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iqbolshoh)
+[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+998997799333)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/998997799333)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iqbolshoh.dev)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/iqbolshoh_dev)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@iqbolshoh_dev)
+
 </div>
