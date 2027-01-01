@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="uz">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
@@ -257,6 +257,15 @@
             margin-top: 30px;
         }
 
+        .social-links a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .social-links a:hover {
+            color: #60a5fa;
+        }
+
         /* footer */
         footer {
             border-top: 1px solid rgba(59,130,246,0.2);
@@ -356,11 +365,11 @@
             <h2>Let's create something <span class="gradient-text">legendary</span></h2>
             <p>From Samarkand to your next big idea — hybrid of tradition and tech.</p>
             <div class="cta-buttons">
-                <a href="#" class="btn" id="contactBtn">📩 iqbolshoh@dev.uz</a>
-                <a href="#" class="btn-outline btn" id="cvBtn">📄 Download inspiration</a>
+                <a href="mailto:iilhomjonov777@gmail.com" class="btn" id="contactBtn">📩 iilhomjonov777@gmail.com</a>
+                <a href="https://iqbolshoh.uz" class="btn-outline btn" id="cvBtn" target="_blank" rel="noopener">🌐 View portfolio</a>
             </div>
             <div style="margin-top: 30px;">
-                <p style="font-size: 0.9rem;">✨ Instagram • GitHub • Telegram • LinkedIn ✨</p>
+                <p class="social-links" style="font-size: 0.9rem;">✨ <a href="https://instagram.com/iqbolshoh.dev" target="_blank" rel="noopener">Instagram</a> • <a href="https://github.com/iqbolshoh" target="_blank" rel="noopener">GitHub</a> • <a href="https://t.me/+998997799333" target="_blank" rel="noopener">Telegram</a> • <a href="https://linkedin.com/in/iqbolshoh" target="_blank" rel="noopener">LinkedIn</a> ✨</p>
             </div>
         </div>
 
@@ -417,18 +426,7 @@
         }
         
         window.addEventListener('scroll', checkCounters);
-        window.addEventListener('load', () => {
-            checkCounters();
-            // extra: alert on contact button (demo purpose)
-            document.getElementById('contactBtn').addEventListener('click', function(e) {
-                e.preventDefault();
-                alert("📧 iqbolshoh@dev.uz — copy this email or connect on GitHub!");
-            });
-            document.getElementById('cvBtn').addEventListener('click', function(e) {
-                e.preventDefault();
-                alert("🚀 'Inspirational CV' concept: Full-Stack Dev | 3+ years | 5 languages | Samarkand spirit");
-            });
-        });
+        window.addEventListener('load', checkCounters);
         
         // smooth scrolling for nav links
         document.querySelectorAll('.nav-links a, .btn[href^="#"]').forEach(anchor => {
