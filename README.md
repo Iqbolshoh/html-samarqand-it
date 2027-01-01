@@ -74,7 +74,7 @@ Everything lives in a single `index.html` file (HTML, CSS and vanilla JavaScript
 | 🦸 Hero | — | Headline, pitch, "Start a project" button, 3 stats, SVG star |
 | 🧩 Services | `#services` | "What I Deliver": Frontend Magic, Backend Power, UI/UX Soul |
 | 🔢 Facts | `#stats` | Four counters that animate on scroll |
-| 📩 Connect | `#contact` | "Let's create something legendary" call to action with contact buttons |
+| 📩 Connect | `#contact` | "Let's create something legendary": email (mailto) and portfolio buttons, plus Instagram, GitHub, Telegram and LinkedIn links |
 | 🦶 Footer | — | Copyright line |
 
 ## 🚀 Getting Started
